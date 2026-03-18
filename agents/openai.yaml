@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Excel to TXT"
+  short_description: "Analyze Excel files and save TXT reports"
+  default_prompt: "Inspect the workbook first, ask a concise multiple-choice clarification if scope is ambiguous, then analyze the Excel data and save a structured TXT report."
